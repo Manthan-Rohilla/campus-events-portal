@@ -1,0 +1,7 @@
+target/
+data/
+tomcat.*/
+.idea/
+*.iml
+.vscode/
+*.log
