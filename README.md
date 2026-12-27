@@ -1,7 +1,6 @@
-================================================================================
+
                         CAMPUS EVENTS PORTAL
                  Advanced Java Programming - Project Report
-================================================================================
 
 Submitted By : Manthan Rohilla
 ERP ID       : 0251BTCS085
